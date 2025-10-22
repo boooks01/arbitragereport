@@ -1,0 +1,15 @@
+{
+  "user_data": {
+    "user_id": "82da4d5f-d760-43a4-af94-2b9c7c22e549",
+    "name": "Test User",
+    "email": "boookssales@gmail.com",
+    "category": "Electronics",
+    "product_type": "Tablets",
+    "roi_threshold": 25,
+    "ranking_limit": 10000,
+    "timestamp": "2025-08-08T17:13:16.906851"
+  },
+  "pdf_filename": "arbitrage_report_20250808_171316.pdf",
+  "html_filename": "arbitrage_report_20250808_171319.html",
+  "download_ready": true
+}

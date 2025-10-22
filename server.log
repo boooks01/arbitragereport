@@ -1,0 +1,222 @@
+Teamwork service initialized with domain: paradiseview -> https://paradiseview.teamwork.com
+Initializing Teamwork team members...
+Server running on port 5000
+SendGrid configured: true
+Teamwork configured: true
+Unable to connect to database: ConnectionError [SequelizeConnectionError]: Control plane request failed: endpoint is disabled
+    at Client._connectionCallback (/home/runner/workspace/node_modules/sequelize/lib/dialects/postgres/connection-manager.js:145:24)
+    at Client._handleErrorWhileConnecting (/home/runner/workspace/node_modules/pg/lib/client.js:336:19)
+    at Client._handleErrorMessage (/home/runner/workspace/node_modules/pg/lib/client.js:356:19)
+    at Connection.emit (node:events:518:28)
+    at /home/runner/workspace/node_modules/pg/lib/connection.js:116:12
+    at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:36:17)
+    at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+    at TLSSocket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3) {
+  parent: error: Control plane request failed: endpoint is disabled
+      at Parser.parseErrorMessage (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:285:98)
+      at Parser.handlePacket (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:122:29)
+      at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:35:38)
+      at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+      at TLSSocket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:191:23) {
+    length: 71,
+    severity: 'ERROR',
+    code: 'XX000',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: undefined,
+    line: undefined,
+    routine: undefined
+  },
+  original: error: Control plane request failed: endpoint is disabled
+      at Parser.parseErrorMessage (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:285:98)
+      at Parser.handlePacket (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:122:29)
+      at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:35:38)
+      at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+      at TLSSocket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:191:23) {
+    length: 71,
+    severity: 'ERROR',
+    code: 'XX000',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: undefined,
+    line: undefined,
+    routine: undefined
+  }
+}
+Database initialized successfully
+Found 3 active team members
+Teamwork service initialized
+Test email endpoint called
+Test user data: {
+  email: 'boookssales@gmail.com',
+  name: 'Michael Dingwall',
+  category: 'Electronics',
+  productType: 'Headphones',
+  roiThreshold: 25,
+  rankingLimit: 50000,
+  timestamp: '2025-06-24T11:30:21.959Z'
+}
+Error creating user: ConnectionError [SequelizeConnectionError]: Control plane request failed: endpoint is disabled
+    at Client._connectionCallback (/home/runner/workspace/node_modules/sequelize/lib/dialects/postgres/connection-manager.js:145:24)
+    at Client._handleErrorWhileConnecting (/home/runner/workspace/node_modules/pg/lib/client.js:336:19)
+    at Client._handleErrorMessage (/home/runner/workspace/node_modules/pg/lib/client.js:356:19)
+    at Connection.emit (node:events:518:28)
+    at /home/runner/workspace/node_modules/pg/lib/connection.js:116:12
+    at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:36:17)
+    at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+    at TLSSocket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3) {
+  parent: error: Control plane request failed: endpoint is disabled
+      at Parser.parseErrorMessage (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:285:98)
+      at Parser.handlePacket (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:122:29)
+      at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:35:38)
+      at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+      at TLSSocket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:191:23) {
+    length: 71,
+    severity: 'ERROR',
+    code: 'XX000',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: undefined,
+    line: undefined,
+    routine: undefined
+  },
+  original: error: Control plane request failed: endpoint is disabled
+      at Parser.parseErrorMessage (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:285:98)
+      at Parser.handlePacket (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:122:29)
+      at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:35:38)
+      at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+      at TLSSocket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:191:23) {
+    length: 71,
+    severity: 'ERROR',
+    code: 'XX000',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: undefined,
+    line: undefined,
+    routine: undefined
+  }
+}
+Test email endpoint error: ConnectionError [SequelizeConnectionError]: Control plane request failed: endpoint is disabled
+    at Client._connectionCallback (/home/runner/workspace/node_modules/sequelize/lib/dialects/postgres/connection-manager.js:145:24)
+    at Client._handleErrorWhileConnecting (/home/runner/workspace/node_modules/pg/lib/client.js:336:19)
+    at Client._handleErrorMessage (/home/runner/workspace/node_modules/pg/lib/client.js:356:19)
+    at Connection.emit (node:events:518:28)
+    at /home/runner/workspace/node_modules/pg/lib/connection.js:116:12
+    at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:36:17)
+    at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+    at TLSSocket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3) {
+  parent: error: Control plane request failed: endpoint is disabled
+      at Parser.parseErrorMessage (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:285:98)
+      at Parser.handlePacket (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:122:29)
+      at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:35:38)
+      at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+      at TLSSocket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:191:23) {
+    length: 71,
+    severity: 'ERROR',
+    code: 'XX000',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: undefined,
+    line: undefined,
+    routine: undefined
+  },
+  original: error: Control plane request failed: endpoint is disabled
+      at Parser.parseErrorMessage (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:285:98)
+      at Parser.handlePacket (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:122:29)
+      at Parser.parse (/home/runner/workspace/node_modules/pg-protocol/dist/parser.js:35:38)
+      at TLSSocket.<anonymous> (/home/runner/workspace/node_modules/pg-protocol/dist/index.js:11:42)
+      at TLSSocket.emit (node:events:518:28)
+      at addChunk (node:internal/streams/readable:561:12)
+      at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+      at Readable.push (node:internal/streams/readable:392:5)
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:191:23) {
+    length: 71,
+    severity: 'ERROR',
+    code: 'XX000',
+    detail: undefined,
+    hint: undefined,
+    position: undefined,
+    internalPosition: undefined,
+    internalQuery: undefined,
+    where: undefined,
+    schema: undefined,
+    table: undefined,
+    column: undefined,
+    dataType: undefined,
+    constraint: undefined,
+    file: undefined,
+    line: undefined,
+    routine: undefined
+  }
+}
